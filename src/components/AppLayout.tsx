@@ -6,6 +6,7 @@ import { useEffect } from "react";
 //@ts-ignore
 import TawkMessengerReact from "@tawk.to/tawk-messenger-react";
 import ChatBot from "./chatbot";
+import OfficeClosurePopup from "./modals/OfficeClosurePopup";
 
 function AppLayout() {
   const { pathname } = useLocation();
@@ -15,6 +16,7 @@ function AppLayout() {
   }, [pathname]);
   return (
     <>
+      <OfficeClosurePopup />
       <Header />
       <main className=" relative">
         <Outlet />
